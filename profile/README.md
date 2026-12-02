@@ -13,5 +13,6 @@ computer.
 
 Issues and pull requests are welcome, including new company job boards. Start
 with the [contributing guide](https://github.com/sponsorscan/sponsorscan/blob/main/CONTRIBUTING.md).
+
 Email [hello@sponsorscan.org](mailto:hello@sponsorscan.org), or
 [support@sponsorscan.org](mailto:support@sponsorscan.org) for help with setup.
